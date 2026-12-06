@@ -60,6 +60,25 @@ def dnevnik_arhiviraj(sID):
     dbLogic.softDeleteItm(ID)
     return redirect(URL_DNEVNIK)
 
+@app.route("/uredi/<sID>", methods = ["GET", "POST"])
+def dnevnik_uredi(sID):
+    data = {
+        "obj" : None,
+        "itm" : 0,
+    }
+    
+    if request.method == "POST":
+        data["teza"] = request.form.get("teza")
+        data["visina"] = request.form.get("visina")
+        
+        if data["teza"] and data["visina"]:
+            data["itm"] = izracunaj_itm(float(data["visina"]), float(data["teza"]))
+            dbLogic.updateData(int(sID), float(data["visina"]), float(data["teza"]), data["itm"])
+        print(data)
+    
+    data["obj"] = dbLogic.getByID(int(sID))
+    print(data["obj"])
+    return render_template("uredi.html", podatki = data)
 
 def izracunaj_itm(visinaCm, tezaKg):
     itm = tezaKg / (visinaCm/100) ** 2

@@ -2,6 +2,12 @@
 
 To je glavni repositorij profesorja za RPS predmet v 2. letniku.
 
+# Projektna naloga
+
+Na spodnji povezavi se lahko ogledate stanje projektne naloge.
+
+[https://sckr-my.sharepoint.com/:x:/g/personal/miha_baloh_sckr_si/cQoCQn426FJrT6LW2AFvKTQ5EgUDnpBMKxEN71J4xeSX7yKtJw](https://sckr-my.sharepoint.com/:x:/g/personal/miha_baloh_sckr_si/cQoCQn426FJrT6LW2AFvKTQ5EgUDnpBMKxEN71J4xeSX7yKtJw)
+
 # Virtualno okolje
 
 ## Windows CMD
